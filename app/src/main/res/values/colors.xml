@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#1A6B4A</color>
+    <color name="green_light">#2E9969</color>
+    <color name="green_pale">#E8F5EF</color>
+    <color name="gold">#C9A84C</color>
+    <color name="gold_light">#F0D078</color>
+    <color name="gold_dark">#8B6914</color>
+    <color name="background">#F7F5F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1C1A14</color>
+    <color name="text_muted">#7A7568</color>
+    <color name="border">#E2DDD4</color>
+    <color name="error_red">#C0392B</color>
+</resources>
